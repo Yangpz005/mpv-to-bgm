@@ -1,0 +1,16 @@
+{
+    "bangumi": {
+        "access_token": "",
+        "refresh_token": "",
+        "api_base_url": ""
+    },
+    "sync": {
+        "threshold": 0.9,
+        "ignore_keywords": ["NCED", "NCOP", "PV", "Menu", "总集篇", "SP"]
+    },
+    "cache": {
+        "db_path": ""
+    },
+    "log_level": "INFO",
+    "log_file": ""
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.output
+.vscode/
+.idea/
+
+# 隐私数据 — 不要上传
+config.json
+manual_mapping.json
+cache.db
+mpv_bgm_sync.log
